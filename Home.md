@@ -41,3 +41,9 @@ El propósito del test es probar cuántos repositorios resiste un robot git prog
 `push_changes.sh [# de repositorios] [prefijo repositorio] [archivos]`
 
 Este script copia los archivos presentes en el parámetro **[archivos]** dentro de cada una de las carpetas de los repositorios marcados como **[prefijo repositorio]_[i]** donde **i** es un número entre 0 y **[# de repositorios]**. Posteriormente marca el commit con un comentario y realiza push del mismo. Este script corre en paralelo.
+
+**assert_issue**
+
+`push_changes.sh [# de repositorios] [prefijo repositorio] [archivo de salida] [# de línea del issue] [texto a comparar]`
+
+Este script realiza un ciclo por todos los repositorios de formato **[prefijo repositorio]_[i]** donde **i** es un número entre 0 y **[# de repositorios]** y recupera el texto en la línea **[# de línea del issue]**. Cada iteración cuenta si la línea recuperada contiene la cadena en [texto a comparar] y retorna un log con el número de éxitos contra el total de repositorios evaluados.
