@@ -24,7 +24,7 @@ Este script elimina localmente y en github todas las carpetas asociadas los # re
 
 **test_install_1.py**
 
-`pytest test_install_1.py -n=[threads] –prefix [prefijo repositorio] –ntests [# de repositorios]`
+`pytest test_install_1.py -n=[threads] –-prefix [prefijo repositorio] –-ntests [# de repositorios]`
 
 El script test_install1.py se corre con pytest y contiene una prueba en selenium con una instancia headless de Google Chrome para realizar la siguiente secuencia de prueba:
 
